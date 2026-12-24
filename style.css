@@ -490,4 +490,4 @@ td:last-child, th:last-child { padding-right: 0; }
 
 /* ---------- "Last updated" date in the footer of every page ----------
    Change the date here only; all pages pick it up. */
-.last-updated::before { content: "Last updated November 2026"; }
+.last-updated::before { content: "Last updated December 2026"; }
